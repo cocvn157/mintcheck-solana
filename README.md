@@ -4,7 +4,7 @@ Built from scratch starting **December 2, 2026** for the Superteam Earn *"Long T
 
 **Live App:** https://cocvn157.github.io/mintcheck-solana/
 **Repository:** https://github.com/cocvn157/mintcheck-solana
-**Demo Video:** Uploaded cleanly alongside the repo on the `media` branch (`mintcheck-demo.mp4`, ~48s HD `1280×720` walkthrough)
+**Demo Video (HD `1280×720`):** [Watch / Download `mintcheck-demo.mp4`](https://cdn.jsdelivr.net/gh/cocvn157/mintcheck-solana@4700f0a4aee4a4d270ffbc2a2885768815f02833/mintcheck-demo.mp4) (`64.8s`, `2.79 MB`, `media` branch)
 
 MintCheck gives everyday Solana users a plain-English pre-swap safety receipt before buying a long-tail token. Paste any mint address, symbol (`JUP`, `PYUSD`, `BONK`, `SOL`), or DEX URL (Jupiter, Birdeye, DexScreener, Pump.fun, Solscan, GeckoTerminal), and MintCheck verifies on-chain mint controls alongside CoinGecko DEX liquidity and round-trip slippage in one calm receipt.
 

@@ -10,8 +10,8 @@
 
 1. **Upload Demo Video (`<= 3 min` link required by Superteam Earn):**
    - Superteam Earn asks for a **YouTube, Loom, or X** video link viewable by anyone with the link.
-   - Local HD file ready to drag-and-drop: `C:\Users\NITRO\.gemini\antigravity\scratch\mintcheck-solana\demo\mintcheck-demo.mp4` (`1280×720`, ~45s).
-   - Direct CDN backup link (also accessible worldwide): `<CDN_VIDEO_URL_AFTER_PUSH>`
+   - Local HD file ready to drag-and-drop: `C:\Users\NITRO\.gemini\antigravity\scratch\mintcheck-solana\demo\mintcheck-demo.mp4` (`1280×720`, `64.8s`, `2.79 MB`).
+   - Direct CDN backup link (verified `HTTP 200`): `https://cdn.jsdelivr.net/gh/cocvn157/mintcheck-solana@4700f0a4aee4a4d270ffbc2a2885768815f02833/mintcheck-demo.mp4`
    - Upload `mintcheck-demo.mp4` to Loom (unlisted/public) or YouTube (Unlisted) or post on X, then paste that URL into Field #2 below.
 
 ---
