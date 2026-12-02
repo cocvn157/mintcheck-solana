@@ -1,0 +1,12 @@
+{
+  "rules": [
+    {
+      "pathPattern": "/inspect/*",
+      "apiPath": "/api/actions/inspect?mint=*"
+    },
+    {
+      "pathPattern": "/",
+      "apiPath": "/api/actions/inspect"
+    }
+  ]
+}
